@@ -1,4 +1,15 @@
 @import "tailwindcss";
+@theme {
+  --color-ink: #0a0f1c;
+  --color-panel: #0f1830;
+  --color-signal: #29d3c6;
+  --color-steel: #3b6fe0;
+  --color-fog: #c9d3e0;
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
 
 :root {
   --background: #ffffff;
