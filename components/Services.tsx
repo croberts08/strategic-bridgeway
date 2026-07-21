@@ -23,7 +23,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="bg-slate-50 py-20">
+    <section id="services" className="bg-slate-50 py-20">
       <div className="mx-auto max-w-7xl px-8">
         <div className="text-center mb-14">
           <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">
