@@ -38,7 +38,7 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-slate-400">
               <li>info@strategicbridgeway.com</li>
-              <li>(555) 123-4567</li>
+              <li>(302) 281-4229</li>
             </ul>
           </div>
         </div>

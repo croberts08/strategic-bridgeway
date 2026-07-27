@@ -1,10 +1,10 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(request: Request) {
   try {
+    const resend = new Resend(process.env.RESEND_API_KEY);
+
     const { name, email, message } = await request.json();
 
     if (!name || !email || !message) {
@@ -15,7 +15,7 @@ export async function POST(request: Request) {
     }
 
     await resend.emails.send({
-      from: "Strategic Bridgeway Website <info@strategicbridgeway.com>",
+      from: "Strategic Bridgeway Website <contact@strategicbridgeway.com>",
       to: process.env.CONTACT_EMAIL as string,
       replyTo: email,
       subject: `New contact form message from ${name}`,
